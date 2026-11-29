@@ -7,4 +7,5 @@ Esta documentación reúne los ejercicios 1B, 2B, 3B y 4B de la actividad 21, de
 - [Ejercicio 1B](ejercicio1B.md)
 - [Ejercicio 2B](ejercicio2B.md)
 - [Ejercicio 3B](ejercicio3B.md)
+- [Ejercicio 4A](ejercicio4A.md)
 - [Ejercicio 4B](ejercicio4B.md)
