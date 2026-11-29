@@ -65,11 +65,11 @@ http://localhost:4000
 Compruebo que el tema se muestra correctamente y que puedo navegar por las distintas secciones.
 
 **Captura 1:** mostrar el repositorio Lagrange importado en mi cuenta de GitHub.
-![1](Documentación/images2A/Captura1.png)
+![1](/actividad21-4A/docs/images2A/Captura1.png)
 
 **Captura 2:** mostrar la clonación del repositorio y la instalación de dependencias.
 
-![2](Documentación/images2A/Captura2.png)
+![2](/actividad21-4A/docs//images2A/Captura2.png)
 
 ---
 
@@ -114,7 +114,7 @@ Guardo los cambios con `Ctrl + O` y salgo con `Ctrl + X`.
 
 **Captura 3. Configuración de `_config.yml`.**
 
-![3](Documentación/images2A/Captura3.png)
+![3](/actividad21-4A/docs//images2A/Captura3.png)
 
 ### 2.2. Configurar el menú de navegación
 
@@ -160,7 +160,7 @@ Guardo el archivo.
 
 **Captura 4. Configuración del menú de navegación.**
 
-![4](Documentación/images2A/Captura4.png)
+![4](/actividad21-4A/docs/images2A/Captura4.png)
 
 ### 2.3. Personalizar la página principal
 
@@ -218,7 +218,7 @@ De esta forma, la portada mostrará mi presentación y las entradas del blog.
 
 **Captura 5. Personalización de la página principal.**
 
-![5](Documentación/images2A/Captura5.png)
+![5](/actividad21-4A/docs//images2A/Captura5.png)
 
 ### 2.4. Personalizar la página «Sobre mí»
 
@@ -268,7 +268,7 @@ Guardo los cambios.
 
 **Captura 6. Personalización de la página Sobre mí.**
 
-![6](Documentación/images2A/Captura6.png)
+![6](/actividad21-4A/docs/images2A/Captura6.png)
 
 ### 2.5. Configurar la página de publicaciones
 
@@ -346,7 +346,7 @@ Esta página aparecerá en el menú gracias a la configuración realizada en `_d
 
 **Captura 7. Creación de la página Servidores y contenedores.**
 
-![7](Documentación/images2A/Captura7.png)
+![7](/actividad21-4A/docs/images2A/Captura7.png)
 
 ### 2.7. Crear las publicaciones del ejercicio 1A
 
@@ -571,7 +571,7 @@ Conservo las fechas originales del ejercicio 1A para mantener el mismo orden cro
 
 **Captura 8. Creación de las publicaciones.**
 
-![8](Documentación/images2A/Captura8.png)
+![8](/actividad21-4A/docs/images2A/Captura8.png)
 
 ### 2.8. Añadir imágenes a las páginas y publicaciones
 
@@ -601,7 +601,7 @@ Voy a utilizar cuatro imágenes relacionadas con las prácticas:
 
 **Captura 9. Imágenes incorporadas al proyecto.**
 
-![9](Documentación/images2A/Captura9.png)
+![9](/actividad21-4A/docs/images2A/Captura9.png)
 
 ---
 
@@ -645,14 +645,13 @@ Cuando termino la comprobación, detengo el servidor con `Ctrl + C`.
 
 **Captura 10. Blog funcionando en local.**
 
-![10](Documentación/images2A/Captura10.png)
+![10](/actividad21-4A/docs/images2A/Captura10.png)
 
 **Captura 11. Comprobación de publicaciones e imágenes.**
 
-![11](Documentación/images2A/Captura11.png)
+![11](/actividad21-4A/docs/images2A/Captura11.png)
 
-![11](Documentación/images2A/Captura11.1.png)
-
+![11](/actividad21-4A/docs/images2A/Captura11.1.png)
 ---
 
 ## 4. Generar el sitio estático en el directorio docs
@@ -714,11 +713,11 @@ ls -la docs/
 
 **Captura 12. Compilación del sitio en docs.**
 
-![12](Documentación/images2A/Captura12.png)
+![12](/actividad21-4A/docs/images2A/Captura12.png)
 
 **Captura 13. Contenido de docs y archivo .nojekyll.**
 
-![13](Documentación/images2A/Captura13.png)
+![13](/actividad21-4A/docs/images2A/Captura13.png)
 
 ### 4.2. Comprobar las rutas de los recursos
 
@@ -792,7 +791,7 @@ Una vez terminado, entro en GitHub y compruebo que aparece la carpeta `docs` con
 
 **Captura 14. Repositorio actualizado en GitHub.**
 
-![14](Documentación/images2A/Captura14.png)
+![14](/actividad21-4A/docs/images2A/Captura14.png)
 
 ### 5.2. Configurar GitHub Pages
 
@@ -811,7 +810,7 @@ El archivo `.nojekyll` evita que se vuelva a aplicar el procesamiento de Jekyll.
 
 **Captura 15. Configuración de GitHub Pages.**
 
-![15](Documentación/images2A/Captura15.png)
+![15](/actividad21-4A/docs/images2A/Captura15.png)
 
 ### 5.3. Comprobar la publicación
 
@@ -827,35 +826,35 @@ Compruebo que el sitio se publica correctamente y que funcionan las diferentes s
 
 **Captura 16. Página principal publicada.**
 
-![16](Documentación/images2A/Captura16.png)
+![16](/actividad21-4A/docs/images2A/Captura16.png)
 
-![17](Documentación/images2A/Captura17.png)
+![17](/actividad21-4A/docs/images2A/Captura17.png)
 
 **Captura 17. Página Sobre mí.**
 
-![17.1](Documentación/images2A/Captura17.1.png)
+![17.1](/actividad21-4A/docs/images2A/Captura17.1.png)
 
 **Captura 18. Página Servidores y contenedores.**
 
-![18](Documentación/images2A/Captura18.png)
+![18](/actividad21-4A/docs/images2A/Captura18.png)
 
 **Captura 19. Listado de publicaciones.**
 
-![19](Documentación/images2A/Captura19.png)
+![19](/actividad21-4A/docs/images2A/Captura19.png)
 
 **Captura 20. Publicación de Apache en Ubuntu Server.**
 
-![20](Documentación/images2A/Captura20.png)
+![20](/actividad21-4A/docs/images2A/Captura20.png)
 
 **Captura 21. Publicación Apache frente a Nginx.**
 
 
-![21](Documentación/images2A/Captura21.png)
+![21](/actividad21-4A/docs/images2A/Captura21.png)
 
 **Captura 22. Publicación Mi primer contenedor Docker.**
 
 
-![22](Documentación/images2A/Captura22.png)
+![22](/actividad21-4A/docsimages2A/Captura22.png)
 
 ---
 
