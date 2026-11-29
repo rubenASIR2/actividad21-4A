@@ -1,17 +1,10 @@
-# Welcome to MkDocs
+# Actividad 21
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+Documentación de los ejercicios 1B, 2B, 3B y 4B, generada con MkDocs.
 
-## Commands
+![Portada](portada.png)
 
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
-
-## Project layout
-
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+- [Ejercicio 1B](ejercicio1B.md)
+- [Ejercicio 2B](ejercicio2B.md)
+- [Ejercicio 3B](ejercicio3B.md)
+- [Ejercicio 4B](ejercicio4B.md)
