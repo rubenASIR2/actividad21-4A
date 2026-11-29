@@ -49,7 +49,7 @@ Los archivos que necesito son:
 **Captura 1:** ejecución de la compilación y la comprobación de los archivos `index.html` y `404.html`.
 
 --- 
-![1](/actividad21-4A/docs/images1B/Captura1.png)
+![1](/docs/images1B/Captura1.png)
 
 
 ## 2. Crear y configurar el bucket en Amazon S3
