@@ -3,8 +3,7 @@ docs_dir: docs
 site_dir: site
 
 theme:
-  name: material
-  language: es
+  name: mkdocs
 
 nav:
   - Inicio: index.md
@@ -16,4 +15,4 @@ nav:
 markdown_extensions:
   - admonition
   - tables
-  - pymdownx.superfences
+  - fenced_code
