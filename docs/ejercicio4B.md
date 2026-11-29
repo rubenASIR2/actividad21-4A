@@ -1,4 +1,4 @@
-# Ejercicio 4B: documentación MkDocs en S3, con Amplify y CloudFront
+# Ejercicio 4B: documentación MkDocs en S3, con Amplify y CloudFront (ultima página)
 
 Subo la documentación del ejercicio 4A y de lo demás a un bucket S3 público y la sirvo desde ese mismo bucket de dos formas: con AWS Amplify (parte A) y con una distribución de CloudFront (parte B).
 
