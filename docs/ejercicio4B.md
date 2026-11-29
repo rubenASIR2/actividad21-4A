@@ -128,71 +128,17 @@ Qué hace cada regla:
 
 ---
 
-## 5. Parte B: CloudFront delante del bucket
+## 5. Parte B: CloudFront delante del bucket (no realizada por permisos)
 
-Muestro el endpoint que tengo que pegar:
+Intenté crear la distribución de CloudFront siguiendo los pasos del enunciado, pero
+AWS rechazó la creación con este error:
 
-```bash
-echo $ENDPOINT
+```text
+User is not authorized to perform: cloudfront:CreateDistribution
+on resource: arn:aws:cloudfront::<ID-CUENTA>:distribution/*
+because no identity-based policy allows the cloudfront:CreateDistribution action
 ```
 
-1. **CloudFront → Crear distribución**
-2. Tipo de origen: **Other** (otro).
-3. En el dominio de origen **pego a mano el endpoint web**, sin `http://`. No elijo el bucket que sugiere el desplegable.
-4. En la configuración del origen (*Customize origin settings*): protocolo **solo HTTP**, porque el endpoint web de S3 no admite HTTPS.
-5. Política de protocolo del visor: **Redirect HTTP to HTTPS**.
-6. Dejo el resto por defecto y **no activo WAF**.
-7. Creo la distribución, espero a que termine de implementarse y abro `https://dXXXXXXXX.cloudfront.net`.
+Ninguna política de mi identidad en el laboratorio permite esa acción, por lo que no
+he podido completar esta parte.
 
-
-📷 Captura 12: sitio en CloudFront.
-
----
-
-## 6. Actualizar los dos sitios
-
-Elijo CloudFront como URL principal. En `nano mkdocs.yml` pongo mi dirección:
-
-```yaml
-site_url: "https://dXXXXXXXX.cloudfront.net/"
-```
-
-Edito una página, recompilo y sincronizo:
-
-```bash
-cd ~/actividad21-4A
-printf '\n**Actualización:** documentación publicada en S3, Amplify y CloudFront.\n' >> docs/index.md
-mkdocs build --clean
-aws s3 sync site/ s3://$BUCKET --delete
-```
-
-### Qué veo antes de actualizar
-
-| URL | Resultado esperado | Motivo |
-|---|---|---|
-| Endpoint web de S3 | Cambio visible | Sirve directamente el bucket |
-| Amplify | Versión anterior | Hay que volver a implementar |
-| CloudFront | Versión anterior, si la página ya estaba en caché | Hay que invalidar la caché |
-
-📷 Captura 13: las tres URL tras sincronizar.
-
-### Actualizar Amplify
-
-```bash
-APP_ID=$(aws amplify list-apps --query "apps[?name=='actividad21-4B'].appId" --output text)
-aws amplify start-deployment --app-id $APP_ID --branch-name main \
-  --source-url s3://$BUCKET --source-url-type BUCKET_PREFIX
-```
-
-### Actualizar CloudFront
-
-```bash
-DIST_ID=$(aws cloudfront list-distributions --query "DistributionList.Items[?Origins.Items[0].DomainName=='$ENDPOINT'].Id" --output text)
-aws cloudfront create-invalidation --distribution-id $DIST_ID --paths "/*"
-```
-
-Espero unos minutos y recargo las dos direcciones con `Ctrl+F5`.
-
-📷 Captura 14: Amplify actualizado.
-
-📷 Captura 15: invalidación completada y CloudFront actualizado.
