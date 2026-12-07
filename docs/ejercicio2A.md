@@ -871,3 +871,4 @@ Por último, he generado el sitio estático en local utilizando `docs` como dire
 De esta forma, GitHub no realiza la compilación de Jekyll, sino que publica directamente los archivos estáticos generados previamente en mi equipo.
 
 Esta práctica me ha permitido profundizar en la personalización de temas de Jekyll, la gestión de repositorios Git y el despliegue de sitios web estáticos mediante GitHub Pages.
+IAW.
