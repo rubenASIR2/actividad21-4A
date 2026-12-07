@@ -29,7 +29,7 @@ El resultado queda en `site/`, con `index.html` y `404.html`.
 
 📷 Captura 1: compilación y contenido de `site/`.
 
-![1](/images4B/Captura1.png)
+![1](images4B/Captura1.png)
 
 ---
 
@@ -80,11 +80,11 @@ aws s3 sync site/ s3://$BUCKET --delete
 aws s3 ls s3://$BUCKET
 
 ``
-![4](/images4B/Captura2.png)
+![4](images4B/Captura2.png)
 
 📷 Captura 5: sitio en el endpoint web de S3.
 
-![5](/images4B/Captura3.png)
+![5](images4B/Captura3.png)
 ---
 
 ## 4. Parte A: Amplify desde el bucket
@@ -100,11 +100,11 @@ Si aparece un error `AccessControlList`, activo las ACL en **S3 → bucket → P
 
 📷 Captura 6: configuración con Amazon S3.
 
-![5](/images4B/Captura4.png)
+![5](images4B/Captura4.png)
 
 📷 Captura 7: sitio en Amplify.
 
-![6](/images4B/Captura5.png)
+![6](images4B/Captura5.png)
 
 ### Política del bucket
 
@@ -122,7 +122,7 @@ Qué hace cada regla:
 
 📷 Captura 8: política 
 
-![7](/images4B/Politicabucket.png)
+![7](images4B/Politicabucket.png)
 
 
 
